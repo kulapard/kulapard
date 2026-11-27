@@ -17,6 +17,13 @@ open-source tools, mostly for aiohttp and MCP.
 **Writing**
 
 - [Asyncio: How to Say Goodbye Without Losing Your Data](https://hackernoon.com/asyncio-how-to-say-goodbye-without-losing-your-data)
+- [Don't OFFSET Your SQL Query's Performance](https://hackernoon.com/dont-offset-your-sql-querys-performance)
+- [Python Static Analysis Tools: Clean Your Code Before Running](https://hackernoon.com/python-static-analysis-tools-clean-your-code-before-running)
 - [OpenAI GPT: How to Create a YouTube Summary](https://hackernoon.com/openai-gpt-how-to-create-a-youtube-summary)
+- [marshmallow vs marshmallow-recipe vs pydantic](https://github.com/kulapard/python-serialization-comparison): serialization benchmarks, feature matrix and install size
+
+More on [HackerNoon](https://hackernoon.com/u/taras_n4git).
 
 **Contact:** [taras.bio](https://taras.bio) · [LinkedIn](https://www.linkedin.com/in/kulapard) · [Telegram](https://t.me/kulapard)
+
+[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=kulapard)](https://git.io/streak-stats)
