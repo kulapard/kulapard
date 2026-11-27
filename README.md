@@ -26,4 +26,4 @@ More on [HackerNoon](https://hackernoon.com/u/kulapard).
 
 **Contact:** [taras.bio](https://taras.bio) · [LinkedIn](https://www.linkedin.com/in/kulapard) · [Telegram](https://t.me/kulapard)
 
-[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=kulapard)](https://git.io/streak-stats)
+<a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
