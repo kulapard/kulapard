@@ -1,7 +1,7 @@
 ### Hi, I'm Taras
 
 I'm a backend engineer with 10+ years of Python and Go. At [ANNA Money](https://anna.money) I work on
-banking services and the LLM agents around them. In my spare time I write
+banking services, customer support tooling and the LLM agents around them. In my spare time I write
 open-source tools, mostly for aiohttp and MCP.
 
 **Open source**
