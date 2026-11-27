@@ -22,7 +22,7 @@ open-source tools, mostly for aiohttp and MCP.
 - [OpenAI GPT: How to Create a YouTube Summary](https://hackernoon.com/openai-gpt-how-to-create-a-youtube-summary)
 - [marshmallow vs marshmallow-recipe vs pydantic](https://github.com/kulapard/python-serialization-comparison): serialization benchmarks, feature matrix and install size
 
-More on [HackerNoon](https://hackernoon.com/u/taras_n4git).
+More on [HackerNoon](https://hackernoon.com/u/kulapard).
 
 **Contact:** [taras.bio](https://taras.bio) · [LinkedIn](https://www.linkedin.com/in/kulapard) · [Telegram](https://t.me/kulapard)
 
