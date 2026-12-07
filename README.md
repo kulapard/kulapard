@@ -11,6 +11,7 @@ open-source tools, mostly for aiohttp and MCP.
 | [aiohttp-mcp](https://github.com/kulapard/aiohttp-mcp) | Native MCP server toolkit for aiohttp: Streamable HTTP, 3 runtime dependencies · [PyPI](https://pypi.org/project/aiohttp-mcp/) |
 | [aiohttp-mcp-client](https://github.com/kulapard/aiohttp-mcp-client) | MCP client on aiohttp, 1 runtime dependency · [PyPI](https://pypi.org/project/aiohttp-mcp-client/) |
 | [aiohttp-apigami](https://github.com/anna-money/aiohttp-apigami) | OpenAPI docs and request validation for aiohttp; maintainer · [PyPI](https://pypi.org/project/aiohttp-apigami/) |
+| [pi-laconic](https://github.com/kulapard/pi-laconic) | Terse, token-efficient output mode for the Pi coding agent: skills and an extension · [npm](https://www.npmjs.com/package/pi-laconic) |
 | [dayone-to-obsidian](https://github.com/kulapard/dayone-to-obsidian) | CLI for migrating Day One journals to Obsidian · [PyPI](https://pypi.org/project/dayone-to-obsidian/) |
 | [go-eatme](https://github.com/kulapard/go-eatme) | Go CLI that runs git/hg commands across many repositories concurrently · Homebrew |
 
